@@ -1,7 +1,4 @@
 /* 
-
-
-
 S  - The Single Responsibility Principle (SRP)
    - Each class should have one reason to change.
       -UserViewModel only manages user UI state
@@ -31,6 +28,4 @@ I  - The Interface Segregation Principle (ISP)
 D  - The Dependency Inversion Principle (DIP)
    - High-level modules should depend on abstractions, not concrete classes.
    - UserViewModel (high-level) depends on abstract UserRepository, not the concrete UserRepositoryImpl.
-
-
  */
