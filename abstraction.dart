@@ -21,3 +21,17 @@ class Lenovo extends Laptop {
     // TODO: implement turnOn
   }
 }
+
+// interface og the class Laptop
+// Interface means skelton body of the parent class , and in the child class generate polymorphisom autometically
+class MacBook2 implements Laptop {
+  @override
+  void turnOff() {
+    // TODO: implement turnOff
+  }
+
+  @override
+  void turnOn() {
+    // TODO: implement turnOn
+  }
+}
